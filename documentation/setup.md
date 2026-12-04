@@ -30,10 +30,10 @@
 ## Exemples d'utilisation
 Voir exemples vidéos [ici](./video/).
 
-<video src="./video/RinTest1.mp4" width="640" height="360" controls></video>
-<video src="./video/RinTest2.mp4" width="640" height="360" controls></video>
-<video src="./video/MesmerizerTest1.mp4" width="640" height="360" controls></video>
-<video src="./video/MesmerizerTest2.mp4" width="640" height="360" controls></video>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/w2V71ipKomI?si=W_S3TuYfRu4k-JTl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zuh3HO-vwKg?si=-B6qRs-IzJNwNBBg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Gp3rOj-x5HA?si=-HgoOfU9eCT0dVOA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/n4tvQ4EvKz0?si=dUz27h0008aPvxq6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 # Configuration (EN)
 
