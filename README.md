@@ -2,17 +2,21 @@
 Projet d'installation final
 
 ## Logiciels utilisés
+[Téléchargements](./documentation/sources.md)
+
 Portable :
 ~~- VSeeFace (fuite de mémoire) pour le rendu du modèle~~
 - VNyan (recommandé) pour le rendu du modèle
 - XR-Animator pour la capture de mouvement (mocap) via MediaPipe
 
 Non portable :
-- OBS (profil situé dans `/SeeFaceOBS`) pour la caméra virtuelle et la composition (installez les plugins Kinect, webcam et Spout2)
+- OBS (profil situé dans `/SeeFaceOBS`) pour la caméra virtuelle et la composition (installez les plugins Kinect webcam et Spout2)
 
 VRM models stored in `/avatars`
 
 ## Configuration (webcam)
+[Configuration](./documentation/setup.md)
+
 - Kinect v2 -> OBS n° 1, caméra virtuelle
 - Caméra virtuelle (ou webcam dédiée) -> XR-Animator
 - XR-Animator VMC -> VSeeFace/VNyan
