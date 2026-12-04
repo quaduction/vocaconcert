@@ -26,7 +26,9 @@ VRM models stored in `/avatars`
 # Vocaconcert (EN)
 Installation final project
 
-## Used software
+## Downloads
+[Downloads](./documentation/sources.md)
+
 Portable:
 - ~~VSeeFace (memory leak) for model render~~
 - VNyan (preferred) for model render
@@ -37,9 +39,5 @@ Non-portable:
 
 VRM models stored in `/avatars`
 
-## Setup (webcam)
-- Kinect v2 -> OBS #1, virtual camera
-- virtual camera (or dedicated webcam) -> XR-Animator
-- XR-Animator VMC -> VSeeFace/VNyan
-- VSeeFace transparent capture / VNyan spout2 -> OBS #2, scene
-- scene -> project to screen
+## Setup
+[Configuration](./documentation/setup.md)
