@@ -5,7 +5,7 @@ Projet d'installation final
 [Téléchargements](./documentation/sources.md)
 
 Portable :
-~~- VSeeFace (fuite de mémoire) pour le rendu du modèle~~
+- ~~VSeeFace (fuite de mémoire) pour le rendu du modèle~~
 - VNyan (recommandé) pour le rendu du modèle
 - XR-Animator pour la capture de mouvement (mocap) via MediaPipe
 
@@ -28,7 +28,7 @@ Installation final project
 
 ## Used software
 Portable:
-~~- VSeeFace (memory leak) for model render~~
+- ~~VSeeFace (memory leak) for model render~~
 - VNyan (preferred) for model render
 - XR-Animator for mediapipe mocap
 
