@@ -12,8 +12,8 @@
 - Scène -> projection sur écran
 
 ## Exemples d'utilisation
-![Rin](./video/RinTest1.mp4)
-![Mesmerizer](./video/MesmerizerTest1.mp4)
+<video src="./video/RinTest1.mp4" width="640" height="360" controls></video>
+<video src="./video/MesmerizerTest1.mp4" width="640" height="360" controls></video>
 
 # Configuration (EN)
 
@@ -29,5 +29,5 @@
 - Scène -> projection sur écran
 
 ## Use Examples
-![Rin](./video/RinTest1.mp4)
-![Mesmerizer](./video/MesmerizerTest1.mp4)
+<video src="./video/RinTest1.mp4" width="640" height="360" controls></video>
+<video src="./video/MesmerizerTest1.mp4" width="640" height="360" controls></video>
