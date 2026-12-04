@@ -1,9 +1,30 @@
-# Vocaconcert
+# Vocaconcert (FR)
+Projet d'installation final
+
+## Logiciels utilisés
+Portable :
+~~- VSeeFace (fuite de mémoire) pour le rendu du modèle~~
+- VNyan (recommandé) pour le rendu du modèle
+- XR-Animator pour la capture de mouvement (mocap) via MediaPipe
+
+Non portable :
+- OBS (profil situé dans `/SeeFaceOBS`) pour la caméra virtuelle et la composition (installez les plugins Kinect, webcam et Spout2)
+
+VRM models stored in `/avatars`
+
+## Configuration (webcam)
+- Kinect v2 -> OBS n° 1, caméra virtuelle
+- Caméra virtuelle (ou webcam dédiée) -> XR-Animator
+- XR-Animator VMC -> VSeeFace/VNyan
+- Capture avec fond transparent (VSeeFace) / Spout2 (VNyan) -> OBS n° 2, scène
+- Scène -> projection sur écran
+
+# Vocaconcert (EN)
 Installation final project
 
 ## Used software
 Portable:
-- VSeeFace (memory leak) for model render
+~~- VSeeFace (memory leak) for model render~~
 - VNyan (preferred) for model render
 - XR-Animator for mediapipe mocap
 
