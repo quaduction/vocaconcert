@@ -12,7 +12,7 @@ Portable :
 Non portable :
 - OBS (profil situé dans `/SeeFaceOBS`) pour la caméra virtuelle et la composition (installez les plugins Kinect webcam et Spout2)
 
-VRM models stored in `/avatars`
+Modèles VRM stockés dans `/avatars`
 
 ## Configuration (webcam)
 [Configuration](./documentation/setup.md)
