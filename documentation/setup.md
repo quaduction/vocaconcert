@@ -28,6 +28,8 @@
 - Scène -> projection sur écran
 
 ## Exemples d'utilisation
+Voir exemples vidéos [ici](./video/).
+
 <video src="./video/RinTest1.mp4" width="640" height="360" controls></video>
 <video src="./video/RinTest2.mp4" width="640" height="360" controls></video>
 <video src="./video/MesmerizerTest1.mp4" width="640" height="360" controls></video>
