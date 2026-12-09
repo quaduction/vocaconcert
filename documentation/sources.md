@@ -6,6 +6,7 @@
   - [Spout2](https://github.com/off-world-live/obs-spout2-plugin)
 - [VNyan](https://suvidriel.itch.io/vnyan)
 - [XR Animator](https://github.com/ButzYung/SystemAnimatorOnline)
+- [Amethyst](https://github.com/KinectToVR/Amethyst-Releases/releases/tag/v1.3.4.0)
 - [QLC+](https://www.qlcplus.org/download) (Laser/lumières)
 
 ## Avatars
@@ -20,6 +21,7 @@
 - [OBS](https://obsproject.com/download)
 - [VNyan](https://suvidriel.itch.io/vnyan)
 - [XR Animator](https://github.com/ButzYung/SystemAnimatorOnline)
+- [Amethyst](https://github.com/KinectToVR/Amethyst-Releases/releases/tag/v1.3.4.0)
 - [QLC+](https://www.qlcplus.org/download) (Laser/lights)
 
 ## Avatars
