@@ -1,5 +1,7 @@
 # Vocaconcert (FR)
-Projet d'installation final
+Concert interactif avec hologrammes Vocaloid. Le spectateur se voit projeté sur l'écran sous les traits d'un personnage Vocaloid, aux côtés d'autres personnages Vocaloid, lors d'un enchaînement de chansons.
+
+Si disponibles, des couches de verre placées devant une projection *Hologram Ready* peuvent simuler une projection tridimensionnelle d'un vocaloid, simulant ainsi un hologramme.
 
 ## Logiciels utilisés
 [Téléchargements](./documentation/sources.md)
@@ -25,7 +27,9 @@ Modèles VRM stockés dans `/avatars` (créer le dossier).
 Voir exemples vidéos de la projection [ici](https://www.youtube.com/playlist?list=PLbRUM7dVgNC0).
 
 # Vocaconcert (EN)
-Installation final project
+Vocaloid Hologram Ready & Interactive Projection concert. The spectator sees themselves projected onto the screen as a vocaloid model alongside other vocaloids performating a rotation of songs.
+
+If available, layers of glass in front of an Hologram Ready projection can simulate a three-dimensional projection of a vocaloid, simulating an hologram.
 
 ## Downloads
 [Downloads](./documentation/sources.md)
